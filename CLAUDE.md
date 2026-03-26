@@ -4,7 +4,7 @@
 
 Sistema Django para consultas de **Listas Restrictivas LAFT** (Lavado de Activos y Financiamiento del Terrorismo). Permite a empresas verificar clientes/proveedores contra listas restrictivas nacionales e internacionales mediante conexión a la API externa **ConsultaListasPeps**.
 
-**Dominio de producción:** `comertex.vadomconsultas.com`
+**Dominio de producción:** `campesa.vadomconsultas.com`
 
 **Última actualización:** Enero 2026
 
@@ -28,7 +28,7 @@ Sistema Django para consultas de **Listas Restrictivas LAFT** (Lavado de Activos
 ## Estructura del Proyecto
 
 ```
-comertex_listas/
+campesa_listas/
 ├── gestor_listas/          # Proyecto principal Django
 │   ├── settings.py         # Configuración (S3, DB, API credentials)
 │   ├── urls.py             # URLs raíz
@@ -331,7 +331,7 @@ vadomdata/
 **Estructura:**
 ```
 vadomdata/
-└── {S3_CLIENT_PREFIX}/     # ej: comertex/
+└── {S3_CLIENT_PREFIX}/     # ej: campesa/
     ├── static/             # Archivos estáticos (CSS, JS, imágenes)
     └── media/              # Archivos subidos
         └── cargas_masivas/
@@ -346,7 +346,7 @@ vadomdata/
 
 ```bash
 # Activar entorno virtual (Windows)
-cd comertex_listas
+cd campesa_listas
 .\venv\Scripts\activate
 
 # Migraciones
